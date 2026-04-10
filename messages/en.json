@@ -1,0 +1,105 @@
+{
+  "HomePage": {
+    "heroTitle": "Find Clothes That Matches Your Style",
+    "heroDescription": "Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.",
+    "shopNow": "Shop Now",
+    "newArrivals": "New Arrivals",
+    "topSelling": "Top Selling",
+    "browseByDressStyle": "Browse by Dress Style",
+    "happyCustomers": "Our Happy Customers",
+    "browseAll": "Browse All",
+    "stats": {
+      "brands": "International Brands",
+      "products": "High-Quality Products",
+      "customers": "Happy Customers"
+    }
+  },
+  "Footer": {
+    "description": "We have clothes that suits your style and which you're proud to wear. From women to men.",
+    "company": "COMPANY",
+    "help": "HELP",
+    "faq": "FAQ",
+    "resources": "RESOURCES",
+    "allRightsReserved": "Wibestore © 2000-2025, All Rights Reserved",
+    "newsletterTitle": "Stay Upto Date About Our Latest Offers",
+    "subscribe": "Subscribe to Newsletter",
+    "emailPlaceholder": "Enter your email address",
+    "about": "About",
+    "features": "Features",
+    "works": "Works",
+    "career": "Career",
+    "customerSupport": "Customer Support",
+    "deliveryDetails": "Delivery Details",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "account": "Account",
+    "manageDeliveries": "Manage Deliveries",
+    "orders": "Orders",
+    "payments": "Payments",
+    "freeEbooks": "Free eBooks",
+    "developmentTutorial": "Development Tutorial",
+    "blog": "How to - Blog",
+    "youtube": "Youtube Playlist"
+  },
+  "Header": {
+    "announcement": "Sign up and get 20% off to your first order.",
+    "signUpNow": "Sign Up Now",
+    "shop": "Shop",
+    "onSale": "On Sale",
+    "newArrivals": "New Arrivals",
+    "brands": "Brands",
+    "searchPlaceholder": "Search for products...",
+    "myAccount": "My Account",
+    "cart": "Cart",
+    "categories": {
+      "men": "Men",
+      "women": "Women",
+      "kids": "Kids",
+      "accessories": "Accessories",
+      "sale": "Sale"
+    }
+  },
+  "Header": {
+    "announcement": "Sign up and get 20% off to your first order.",
+    "signUpNow": "Sign Up Now",
+    "shop": "Shop",
+    "onSale": "On Sale",
+    "newArrivals": "New Arrivals",
+    "brands": "Brands",
+    "searchPlaceholder": "Search for products...",
+    "myAccount": "My Account",
+    "cart": "Cart",
+    "categories": {
+      "men": "Men",
+      "women": "Women",
+      "kids": "Kids",
+      "accessories": "Accessories",
+      "sale": "Sale"
+    }
+  },
+  "LanguageSwitcher": {
+    "switch": "Language",
+    "tr": "Türkçe",
+    "en": "English"
+  },
+  "Cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptySub": "Add some products and come back!",
+    "continueShopping": "Continue Shopping",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "deliveryFee": "Delivery Fee",
+    "free": "Free",
+    "total": "Total",
+    "promoPlaceholder": "Add promo code",
+    "apply": "Apply",
+    "checkout": "Go to Checkout",
+    "size": "Size",
+    "color": "Color",
+    "remove": "Remove",
+    "promoApplied": "Promo code applied!",
+    "promoInvalid": "Invalid promo code."
+  }
+}

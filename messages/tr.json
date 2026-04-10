@@ -1,0 +1,87 @@
+{
+  "HomePage": {
+    "heroTitle": "Tarzınıza Uygun Kıyafetleri Bulun",
+    "heroDescription": "Bireyselliğinizi ön plana çıkarmak ve tarzınıza hitap etmek için titizlikle hazırlanmış geniş ürün yelpazemize göz atın.",
+    "shopNow": "Şimdi Alışveriş Yap",
+    "newArrivals": "Yeni Gelenler",
+    "topSelling": "Çok Satanlar",
+    "browseByDressStyle": "Giyim Tarzına Göre Göz At",
+    "happyCustomers": "Mutlu Müşterilerimiz",
+    "browseAll": "Tümünü İncele",
+    "stats": {
+      "brands": "Uluslararası Marka",
+      "products": "Yüksek Kaliteli Ürün",
+      "customers": "Mutlu Müşteri"
+    }
+  },
+  "Footer": {
+    "description": "Tarzınıza uygun ve giymekten gurur duyacağınız kıyafetlerimiz var. Kadınlardan erkeklere.",
+    "company": "ŞİRKET",
+    "help": "YARDIM",
+    "faq": "SSS",
+    "resources": "KAYNAKLAR",
+    "allRightsReserved": "Wibestore © 2000-2025, Tüm Hakları Saklıdır",
+    "newsletterTitle": "En Son Tekliflerimizden Haberdar Olun",
+    "subscribe": "Bültene Abone Ol",
+    "emailPlaceholder": "E-posta adresinizi girin",
+    "about": "Hakkımızda",
+    "features": "Özellikler",
+    "works": "Çalışmalar",
+    "career": "Kariyer",
+    "customerSupport": "Müşteri Desteği",
+    "deliveryDetails": "Teslimat Detayları",
+    "terms": "Şartlar ve Koşullar",
+    "privacy": "Gizlilik Politikası",
+    "account": "Hesap",
+    "manageDeliveries": "Teslimatları Yönet",
+    "orders": "Siparişler",
+    "payments": "Ödemeler",
+    "freeEbooks": "Ücretsiz E-Kitaplar",
+    "developmentTutorial": "Geliştirme Eğitimi",
+    "blog": "Nasıl Yapılır - Blog",
+    "youtube": "Youtube Oynatma Listesi"
+  },
+  "Header": {
+    "announcement": "Kayıt olun ve ilk siparişinizde %20 indirim kazanın.",
+    "signUpNow": "Şimdi Kayıt Ol",
+    "shop": "Mağaza",
+    "onSale": "İndirimdekiler",
+    "newArrivals": "Yeni Gelenler",
+    "brands": "Markalar",
+    "searchPlaceholder": "Ürün ara...",
+    "myAccount": "Hesabım",
+    "cart": "Sepet",
+    "categories": {
+      "men": "Erkek",
+      "women": "Kadın",
+      "kids": "Çocuk",
+      "accessories": "Aksesuar",
+      "sale": "İndirim"
+    }
+  },
+  "LanguageSwitcher": {
+    "switch": "Dil",
+    "tr": "Türkçe",
+    "en": "English"
+  },
+  "Cart": {
+    "title": "Sepetiniz",
+    "empty": "Sepetiniz boş",
+    "emptySub": "Ürün ekleyin ve tekrar gelin!",
+    "continueShopping": "Alışverişe Devam Et",
+    "orderSummary": "Sipariş Özeti",
+    "subtotal": "Ara Toplam",
+    "discount": "İndirim",
+    "deliveryFee": "Teslimat Ücreti",
+    "free": "Ücretsiz",
+    "total": "Toplam",
+    "promoPlaceholder": "Promosyon kodu ekle",
+    "apply": "Uygula",
+    "checkout": "Ödeme Yap",
+    "size": "Beden",
+    "color": "Renk",
+    "remove": "Kaldır",
+    "promoApplied": "Promosyon kodu uygulandı!",
+    "promoInvalid": "Geçersiz promosyon kodu."
+  }
+}
